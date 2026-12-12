@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lumina Relógio</string>
+    <string name="widget_name">Lumina Liquid Glass (4×3)</string>
+    <string name="widget_description">Relógio Liquid Glass clássico 4×3 com data e próximo alarme (redimensionável de 2×2 a 5×3).</string>
+    <string name="widget_2x2_name">Lumina Compacto (2×2)</string>
+    <string name="widget_2x2_description">Relógio Liquid Glass compacto 2×2 com hora ao vivo e data.</string>
+    <string name="widget_4x2_name">Lumina Barra (4×2)</string>
+    <string name="widget_4x2_description">Barra horizontal Liquid Glass 4×2 com hora, data e próximo alarme.</string>
+    <string name="widget_5x3_name">Lumina Painel (5×3)</string>
+    <string name="widget_5x3_description">Painel Liquid Glass 5×3 com relógio principal, alarme e relógio mundial ao vivo.</string>
+</resources>

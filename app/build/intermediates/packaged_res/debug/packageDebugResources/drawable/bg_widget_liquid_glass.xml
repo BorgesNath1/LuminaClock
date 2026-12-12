@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pin 1 inspired Liquid Glass squircle background with directional top specular rim -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer directional specular rim (bright top-left, fading toward bottom) -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="32dp" />
+            <gradient
+                android:angle="315"
+                android:startColor="#D9FFFFFF"
+                android:centerColor="#38FFFFFF"
+                android:endColor="#1AFFFFFF"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Translucent Liquid Glass body inset by 1.5dp to expose the crisp specular rim -->
+    <item
+        android:bottom="1.5dp"
+        android:left="1.5dp"
+        android:right="1.5dp"
+        android:top="1.5dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="30.5dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="#26FFFFFF"
+                android:centerColor="#38101A16"
+                android:endColor="#66080E0C"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Soft top-edge glass refraction sheen -->
+    <item
+        android:bottom="120dp"
+        android:left="3dp"
+        android:right="3dp"
+        android:top="2dp">
+        <shape android:shape="rectangle">
+            <corners
+                android:topLeftRadius="29dp"
+                android:topRightRadius="29dp"
+                android:bottomLeftRadius="12dp"
+                android:bottomRightRadius="12dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="#2EFFFFFF"
+                android:endColor="#00FFFFFF"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

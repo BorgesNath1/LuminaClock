@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Zero-battery native TextClock embedded inside Jetpack Glance -->
+<TextClock xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_hero_time"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:fontFamily="sans-serif-light"
+    android:format12Hour="HH:mm"
+    android:format24Hour="HH:mm"
+    android:gravity="center"
+    android:includeFontPadding="false"
+    android:letterSpacing="-0.04"
+    android:textColor="#FFFFFFFF"
+    android:textSize="54sp" />

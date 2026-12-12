@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.lumina.clock.ClockModelsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-12T19:26:23.921Z" hostname="NOTEBOOK-NB" time="0.045">
+  <properties/>
+  <testcase name="timeFormattersProduceExpectedOutput" classname="com.lumina.clock.ClockModelsTest" time="0.006"/>
+  <testcase name="oneShotAlarmLaterTodayTriggersSameDay" classname="com.lumina.clock.ClockModelsTest" time="0.011"/>
+  <testcase name="oneShotAlarmInPastTriggersNextDay" classname="com.lumina.clock.ClockModelsTest" time="0.001"/>
+  <testcase name="repeatingWeekdayAlarmSkipsWeekend" classname="com.lumina.clock.ClockModelsTest" time="0.013"/>
+  <testcase name="stopwatchElapsedCalculationIsDriftFree" classname="com.lumina.clock.ClockModelsTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

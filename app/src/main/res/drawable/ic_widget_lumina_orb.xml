@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pin 1 inspired luminous warm-amber orb with frosted glass ring -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    <!-- Warm amber outer glow -->
+    <path
+        android:fillColor="#44F59E0B"
+        android:pathData="M28,6 A22,22 0 1,1 27.99,6 Z" />
+    <!-- Bright golden core -->
+    <path
+        android:fillColor="#FCD34D"
+        android:pathData="M28,13 A15,15 0 1,1 27.99,13 Z" />
+    <!-- Volumetric frosted glass highlight arc (cloud/lens feel) -->
+    <path
+        android:fillColor="#D9FFFFFF"
+        android:pathData="M18,36 C13.5,36 10,32.8 10,28.8 C10,25.2 12.8,22.2 16.4,21.7 C17.8,17.8 21.5,15 26,15 C31.4,15 35.8,19.1 36.2,24.4 C39.5,24.9 42,27.7 42,31.1 C42,34.8 39,36 35.5,36 Z" />
+</vector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Zero-battery native TextClock for lowercase date (Pin 1: "domingo | 12 dez") -->
+<TextClock xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_live_date"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:fontFamily="sans-serif"
+    android:format12Hour="EEE | d MMM"
+    android:format24Hour="EEE | d MMM"
+    android:gravity="center"
+    android:includeFontPadding="false"
+    android:textAllCaps="false"
+    android:textColor="#D9FFFFFF"
+    android:textSize="12sp" />
