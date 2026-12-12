@@ -1,0 +1,24 @@
+changelog:
+  exclude:
+    labels:
+      - ignore-for-release
+      - duplicate
+      - invalid
+  categories:
+    - title: Novidades
+      labels:
+        - enhancement
+        - feat
+        - feature
+    - title: Correções
+      labels:
+        - bug
+        - fix
+    - title: Melhorias & Performance
+      labels:
+        - performance
+        - refactor
+        - ui
+    - title: Outras alterações
+      labels:
+        - "*"
